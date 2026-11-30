@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twitter Home Page</title>
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <link rel="stylesheet" href="./src/output.css" />
+</head>
+<body class="h-[90vh] mx-0 sm:mx-5 mt-5 flex justify-center bg-black">
+    <nav class="pr-2 flex-col justify-between overflow-scroll flex">
+        <ul
+            class="list-none text-white cursor-pointer flex flex-col gap-3 pl-2"
+        >
+            <li class="twitterlogo">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 100 100"
+                    width="30"
+                    height="30"
+                    fill="currentColor"
+                >
+                    <path
+                        fill-rule="evenodd"
+                        d="
+        M 18 12
+        H 92
+        L 84 24
+        L 42 68
+        H 84
+        L 76 82
+        H 8
+        L 16 68
+        L 58 26
+        H 10
+        Z
+
+        M 62 26
+        L 70 26
+        L 34 68
+        H 26
+        Z
+    "
+                    />
+                </svg>
+            </li>
+            <li
+                class="flex hover:text-blue-400 gap-1 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined"> home </span>
+                <span class="hidden sm:block">Home</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined"> search </span>
+                <span class="hidden sm:block">Explore</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined">
+                    notifications
+                </span>
+                <span class="hidden sm:block">Notifications</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined"> mail </span>
+                <span class="hidden sm:block">Messages</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined"> home </span>
+                <span class="hidden sm:block">Grok</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined"> lists </span>
+                <span class="hidden sm:block">Lists</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined"> bookmark </span>
+                <span class="hidden sm:block">Bookmarks</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined"> group </span>
+                <span class="hidden sm:block">Communities</span>
+            </li>
+            <li
+                class="flex gap-2 hover:text-blue-400 hover:bg-gray-900 hover:pl-1 items-center"
+            >
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 100 100"
+                    width="22"
+                    height="22"
+                    fill="currentColor"
+                >
+                    <path
+                        fill-rule="evenodd"
+                        d="
+        M 18 12
+        H 92
+        L 84 24
+        L 42 68
+        H 84
+        L 76 82
+        H 8
+        L 16 68
+        L 58 26
+        H 10
+        Z
+
+        M 62 26
+        L 70 26
+        L 34 68
+        H 26
+        Z
+    "
+                    />
+                </svg>
+
+                <span class="hidden sm:block">Premium</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined">
+                    account_circle
+                </span>
+                <span class="hidden sm:block">Profile</span>
+            </li>
+            <li
+                class="flex gap-1 hover:text-blue-400 hover:bg-gray-900 hover:pl-1"
+            >
+                <span class="material-symbols-outlined"> pending </span>
+                <span class="hidden sm:block">More</span>
+            </li>
+            <li>
+                <button
+                    class="post w-full sm:w-[90%] rounded-full bg-[#219dfa] text-white py-1 px-2 sm:p-1 flex items-center justify-center"
+                >
+                    <span class="hidden sm:block">Post</span>
+                    <span class="material-symbols-outlined sm:hidden">
+                        edit
+                    </span>
+                </button>
+            </li>
+        </ul>
+        <div class="user-account flex items-center gap-2">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK21JcTd2lJdDT3_9dD9vGxhV1eX-Opw-DSx-iyIBnHw&s=10"
+                alt="profile"
+                class="w-9 sm:w-10 rounded-full m-auto cursor-pointer sm:cursor-default"
+            />
+            <div class="userInfo flex-col hidden sm:flex">
+                <span
+                    class="username text-white text-[14px] overflow-x-auto"
+                    >Aryan Shree Kasera</span
+                >
+                <span class="userhandle text-gray-400 text-[10px]"
+                    >@aryanshreekasera</span
+                >
+            </div>
+            <span
+                class="text-gray-400 material-symbols-outlined hidden sm:block"
+            >
+                more_horiz
+            </span>
+        </div>
+    </nav>
+
+    <main
+        class="border-x-[0.5px] w-full sm:w-full md:w-[45%] border-gray-400 flex flex-col gap-2 overflow-scroll"
+    >
+        <div class="flex items-start gap-2 sticky top-[-5px] bg-black z-50">
+            <span
+                class="material-symbols-outlined text-white cursor-pointer"
+            >
+                arrow_back
+            </span>
+            <div class="flex flex-col">
+                <span class="text-white text-xl flex items-center gap-2"
+                    >UserName<img
+                        src="./assets/verified.webp"
+                        alt="verified"
+                        class="w-5"
+                /></span>
+                <span class="text-gray-400 text-sm">50.5K Posts</span>
+            </div>
+        </div>
+        <img src="./assets/cover.png" alt="" />
+        <div
+            class="flex justify-end relative text-white gap-2 py-1 h-[70px] items-center"
+        >
+            <img
+                src="./assets/profile.jpeg"
+                alt=""
+                class="rounded-full absolute left-5 w-[90px] sm:w-[110px] top-[-50px] sm:top-[-68px] border-[3px] border-white z-10"
+            />
+            <span
+                class="material-symbols-outlined rounded-full border-[0.5px] border-gray-600 p-1 hover:bg-gray-800 transition-colors duration-500 ease-linear cursor-pointer"
+            >
+                more_horiz
+            </span>
+            <span
+                class="material-symbols-outlined rounded-full border-[0.5px] border-gray-600 p-1 hover:bg-gray-800 transition-colors duration-500 ease-linear cursor-pointer"
+            >
+                notification_add
+            </span>
+            <span
+                class="rounded-2xl border-[0.5px] p-1 border-gray-600 px-3 hover:bg-gray-800 transition-colors duration-500 ease-linear cursor-pointer"
+                >Following</span
+            >
+        </div>
+        <div class="flex flex-col pl-3">
+            <span
+                class="text-white text-xl flex items-center gap-2 font-bold"
+                >UserName<img
+                    src="./assets/verified.webp"
+                    alt="verified"
+                    class="w-5"
+            /></span>
+            <span class="text-gray-400 text-sm">@Userhandle</span>
+        </div>
+        <p class="text-gray-200 text-[11px] pl-3">
+            Tech enthusiast | Exploring innovation, discovering new ideas,
+            and building something amazing every day. 💻🚀
+        </p>
+        <div
+            class="mb-1 sm:my-0 flex flex-col sm:flex-row text-gray-400 text-[12px] gap-x-4 pl-2"
+        >
+            <div class="flex gap-4">
+                <div class="flex items-center gap-1">
+                    <span class="material-symbols-outlined">
+                        location_on
+                    </span>
+                    NTS
+                </div>
+                <div class="flex items-center gap-1">
+                    <span class="material-symbols-outlined"> link_2 </span>
+                    <a href="" class="text-blue-500">Instagram.com/xyz</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined">
+                    calendar_month
+                </span>
+                Joined June 2009
+            </div>
+        </div>
+        <div class="text-white flex gap-5 pl-3 text-sm">
+            <div>2,236 <span class="text-gray-400">Following</span></div>
+            <div>8.2M <span class="text-gray-400">Followers</span></div>
+        </div>
+        <div>
+            <div class="relative ml-2">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                    alt="profile"
+                    alt=""
+                    class="rounded-full w-[20px] absolute left-0 z-20"
+                />
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                    alt="profile"
+                    alt=""
+                    class="rounded-full w-[20px] absolute left-3 z-10"
+                />
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                    alt="profile"
+                    alt=""
+                    class="rounded-full w-[20px] absolute left-6 z-0"
+                />
+            </div>
+            <p class="text-gray-400 pl-[60px] text-[10px] pt-1">
+                Followed by Greta Thunberg, Zohaib Ahmed and 27 others you
+                follow
+            </p>
+        </div>
+        <div
+            class="sticky top-[40px] p-3 flex flex-col items-start bg-black z-40"
+        >
+            <ul class="flex justify-around w-full">
+                <li class="flex-1 text-center">
+                    <button
+                        class="border-0 main-tab text-white transition-colors duration-300 ease-linear"
+                    >
+                        Posts
+                    </button>
+                </li>
+                <li class="flex-1 text-center">
+                    <button
+                        class="border-0 main-tab text-gray-400 transition-colors duration-300 ease-linear"
+                    >
+                        Requests
+                    </button>
+                </li>
+                <li class="flex-1 text-center">
+                    <button
+                        class="border-0 main-tab text-gray-400 transition-colors duration-300 ease-linear"
+                    >
+                        Media
+                    </button>
+                </li>
+                <li class="flex-1 text-center">
+                    <button
+                        class="border-0 main-tab text-gray-400 transition-colors duration-300 ease-linear"
+                    >
+                        Likes
+                    </button>
+                </li>
+            </ul>
+            <div
+                class="tab-bar line w-1/4 border border-blue-400 transition duration-300 ease-linear translate-[0%]"
+            ></div>
+        </div>
+        <div
+            class="post1 flex flex-col m-1 sm:m-5 bg-gray-950 rounded-2xl p-3"
+        >
+            <div class="post-topic flex justify-between">
+                <div class="user-info flex items-center gap-2">
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                        alt="profile"
+                        alt=""
+                        class="rounded-full w-[30px] left-0 z-20"
+                    />
+                    <div class="flex flex-col sm:flex-row mb-2 sm:mb-0">
+                        <div>
+                            <span
+                                class="username text-white flex items-center gap-1"
+                                >Username
+                                <img
+                                    src="./assets/verified.webp"
+                                    alt="verified"
+                                    class="w-5"
+                            /></span>
+                        </div>
+                        <span class="userhandle text-gray-400"
+                            >@userhandle</span
+                        >
+                    </div>
+
+                    <span class="time text-gray-400">• 1hr</span>
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+            <p class="text-gray-400">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Error voluptatum, eaque
+            </p>
+            <div class="hashtags text-blue-500">#ZPost #Hashtag</div>
+            <div
+                class="m-3 w-full h-[140px] mx-auto rounded-2xl bg-gray-800"
+            >
+                <img src="" alt="" />
+            </div>
+            <div class="post-options flex justify-around"></div>
+        </div>
+        <div
+            class="post2 flex flex-col m-1 sm:m-5 bg-gray-950 rounded-2xl p-3"
+        >
+            <div class="post-topic flex justify-between">
+                <div class="user-info flex items-center gap-2">
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                        alt="profile"
+                        alt=""
+                        class="rounded-full w-[30px] left-0 z-20"
+                    />
+                    <div class="flex flex-col sm:flex-row mb-2 sm:mb-0">
+                        <div>
+                            <span
+                                class="username text-white flex items-center gap-1"
+                                >Username
+                                <img
+                                    src="./assets/verified.webp"
+                                    alt="verified"
+                                    class="w-5"
+                            /></span>
+                        </div>
+                        <span class="userhandle text-gray-400"
+                            >@userhandle</span
+                        >
+                    </div>
+
+                    <span class="time text-gray-400">• 1hr</span>
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+            <p class="text-gray-400">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Error voluptatum, eaque
+            </p>
+            <div class="hashtags text-blue-500">#ZPost #Hashtag</div>
+            <div
+                class="m-3 w-full h-[140px] mx-auto rounded-2xl bg-gray-800"
+            >
+                <img src="" alt="" />
+            </div>
+            <div class="post-options flex justify-around"></div>
+        </div>
+        <div
+            class="post3 flex flex-col m-1 sm:m-5 bg-gray-950 rounded-2xl p-3"
+        >
+            <div class="post-topic flex justify-between">
+                <div class="user-info flex items-center gap-2">
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                        alt="profile"
+                        alt=""
+                        class="rounded-full w-[30px] left-0 z-20"
+                    />
+                    <div class="flex flex-col sm:flex-row mb-2 sm:mb-0">
+                        <div>
+                            <span
+                                class="username text-white flex items-center gap-1"
+                                >Username
+                                <img
+                                    src="./assets/verified.webp"
+                                    alt="verified"
+                                    class="w-5"
+                            /></span>
+                        </div>
+                        <span class="userhandle text-gray-400"
+                            >@userhandle</span
+                        >
+                    </div>
+
+                    <span class="time text-gray-400">• 1hr</span>
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+            <p class="text-gray-400">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Error voluptatum, eaque
+            </p>
+            <div class="hashtags text-blue-500">#ZPost #Hashtag</div>
+            <div
+                class="m-3 w-full h-[140px] mx-auto rounded-2xl bg-gray-800"
+            >
+                <img src="" alt="" />
+            </div>
+            <div class="post-options flex justify-around"></div>
+        </div>
+        <div
+            class="post4 flex flex-col m-1 sm:m-5 bg-gray-950 rounded-2xl p-3"
+        >
+            <div class="post-topic flex justify-between">
+                <div class="user-info flex items-center gap-2">
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                        alt="profile"
+                        alt=""
+                        class="rounded-full w-[30px] left-0 z-20"
+                    />
+                    <div class="flex flex-col sm:flex-row mb-2 sm:mb-0">
+                        <div>
+                            <span
+                                class="username text-white flex items-center gap-1"
+                                >Username
+                                <img
+                                    src="./assets/verified.webp"
+                                    alt="verified"
+                                    class="w-5"
+                            /></span>
+                        </div>
+                        <span class="userhandle text-gray-400"
+                            >@userhandle</span
+                        >
+                    </div>
+
+                    <span class="time text-gray-400">• 1hr</span>
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+            <p class="text-gray-400">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Error voluptatum, eaque
+            </p>
+            <div class="hashtags text-blue-500">#ZPost #Hashtag</div>
+            <div
+                class="m-3 w-full h-[140px] mx-auto rounded-2xl bg-gray-800"
+            >
+                <img src="" alt="" />
+            </div>
+            <div class="post-options flex justify-around"></div>
+        </div>
+    </main>
+
+    <div
+        class="right_sidebar md:flex flex-col pl-3 gap-4 h-full overflow-scroll hidden"
+    >
+        <div class="search_bar flex w-full">
+            <span
+                class="material-symbols-outlined rounded-tl-full rounded-bl-full bg-gray-800 text-gray-400 flex items-center px-2"
+            >
+                search
+            </span>
+            <input
+                type="text"
+                placeholder="Search"
+                class="rounded-tr-full rounded-br-full bg-gray-800 py-2 text-white w-full"
+            />
+        </div>
+
+        <div class="follow flex flex-col gap-2 p-2 bg-gray-950 rounded-2xl">
+            <h2 class="text-white text-xl font-bold">You might like</h2>
+            <div class="channel1 flex items-center gap-4 justify-between">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                    alt="profile"
+                    class="w-10 rounded-full"
+                />
+                <div class="detail flex flex-col">
+                    <span
+                        class="text-white text-[14px] flex gap-1 items-center"
+                        ><span>Channel1 name</span>
+                        <img
+                            src="./assets/verified.webp"
+                            alt="verified"
+                            class="w-4"
+                    /></span>
+                    <span class="text-gray-400 text-[12px]"
+                        >Channel1 handle</span
+                    >
+                </div>
+                <button
+                    class="follow-btn bg-white rounded-2xl p-1.5 px-3 text-sm font-bold"
+                >
+                    Follow
+                </button>
+            </div>
+            <div class="channel2 flex items-center gap-4 justify-between">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                    alt="profile"
+                    class="w-10 rounded-full"
+                />
+                <div class="detail flex flex-col">
+                    <span
+                        class="text-white text-[14px] flex items-center gap-1"
+                        ><span>Channel2 name</span>
+                        <img
+                            src="./assets/verified.webp"
+                            alt="verified"
+                            class="w-4"
+                    /></span>
+                    <span class="text-gray-400 text-[12px]"
+                        >Channel2 handle</span
+                    >
+                </div>
+                <button
+                    class="follow-btn bg-white rounded-2xl p-1.5 px-3 text-sm font-bold"
+                >
+                    Follow
+                </button>
+            </div>
+            <div class="channel3 flex items-center gap-4 justify-between">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIf3dXY6p8FNmzXWimo4sCAx9aLShYREmZJd6VyjdyXw&s"
+                    alt="profile"
+                    class="w-10 rounded-full"
+                />
+                <div class="detail flex flex-col">
+                    <span
+                        class="text-white text-[14px] flex gap-1 items-center"
+                        ><span>Channel3 name</span>
+                        <img
+                            src="./assets/verified.webp"
+                            alt="verified"
+                            class="w-4"
+                    /></span>
+                    <span class="text-gray-400 text-[12px]"
+                        >Channel3 handle</span
+                    >
+                </div>
+                <button
+                    class="follow-btn bg-white rounded-2xl p-1.5 px-3 text-sm font-bold"
+                >
+                    Follow
+                </button>
+            </div>
+            <a href="" class="text-blue-500 no-underline text-sm"
+                >Show more...</a
+            >
+        </div>
+        <div
+            class="whatsHappening flex flex-col bg-gray-950 rounded-2xl p-2 gap-2 overflow-scroll h-full"
+        >
+            <h2
+                class="text-white text-xl sticky top-[-10px] bg-gray-950 pb-2"
+            >
+                What's happening
+            </h2>
+            <div
+                class="trendings flex bg-gray-900 rounded-xl p-2 justify-between cursor-pointer hover:bg-gray-800 transition-colors duration-500 ease-linear"
+            >
+                <div class="flex flex-col">
+                    <h3 class="text-white text-[15px]">WWE Speed</h3>
+                    <p class="text-[11px] text-gray-400">
+                        Wrestling | Every Wedn<sub>s</sub>• June 6,2024
+                    </p>
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+            <div
+                class="trendings flex bg-gray-900 rounded-xl p-2 justify-between cursor-pointer hover:bg-gray-800 transition-colors duration-500 ease-linear"
+            >
+                <div class="flex flex-col">
+                    <p class="text-[11px] text-gray-400">
+                        Technology • Trending
+                    </p>
+                    <h3 class="text-white text text-[15px[">Samsung</h3>
+                    <span class="text-[11px] text-gray-400"
+                        >223.1K posts</span
+                    >
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+            <div
+                class="trendings flex bg-gray-900 rounded-xl p-2 justify-between cursor-pointer hover:bg-gray-800 transition-colors duration-500 ease-linear"
+            >
+                <div class="flex flex-col">
+                    <p class="text-[11px] text-gray-400">
+                        Action • Trending
+                    </p>
+                    <h3 class="text-white text text-[15px[">
+                        #GenshinImpact
+                    </h3>
+                    <span class="text-[11px] text-gray-400"
+                        >97.7K posts</span
+                    >
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+            <div
+                class="trendings flex bg-gray-900 rounded-xl p-2 justify-between cursor-pointer hover:bg-gray-800 transition-colors duration-500 ease-linear"
+            >
+                <div class="flex flex-col">
+                    <p class="text-[11px] text-gray-400">
+                        Politics • Trending
+                    </p>
+                    <h3 class="text-white text text-[15px[">#NDAvsINDIA</h3>
+                    <span class="text-[11px] text-gray-400"
+                        >Tending with:
+                        <a class="text-blue-400"
+                            >#AMarsterspieceTeasers</a
+                        ></span
+                    >
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+            <div
+                class="trendings flex bg-gray-900 rounded-xl p-2 justify-between cursor-pointer hover:bg-gray-800 transition-colors duration-500 ease-linear"
+            >
+                <div class="flex flex-col">
+                    <p class="text-[11px] text-gray-400">
+                        Politics • Trending
+                    </p>
+                    <h3 class="text-white text text-[15px[">
+                        #NitinGadkari
+                    </h3>
+                    <span class="text-[11px] text-gray-400"
+                        >Trending with:
+                        <a class="text-blue-400">
+                            #NDA ki sargikaran</a
+                        ></span
+                    >
+                </div>
+                <span class="text-gray-400 material-symbols-outlined">
+                    more_horiz
+                </span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
