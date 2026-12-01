@@ -652,16 +652,8 @@ video {
   margin-left: 0.5rem;
 }
 
-.mt-5 {
-  margin-top: 1.25rem;
-}
-
 .mt-2 {
   margin-top: 0.5rem;
-}
-
-.mt-1 {
-  margin-top: 0.25rem;
 }
 
 .flex {
@@ -680,16 +672,12 @@ video {
   height: 70px;
 }
 
-.h-\[90vh\] {
-  height: 90vh;
+.h-\[93vh\] {
+  height: 93vh;
 }
 
 .h-full {
   height: 100%;
-}
-
-.h-\[93vh\] {
-  height: 93vh;
 }
 
 .w-1\/4 {
