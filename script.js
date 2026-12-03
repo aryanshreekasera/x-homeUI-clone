@@ -1,4 +1,4 @@
-/*const main_tabs = document.querySelectorAll(".main-tab");
+const main_tabs = document.querySelectorAll(".main-tab");
 const bar = document.querySelector(".tab-bar");
 for (let i = 0; i < main_tabs.length; i++) {
     main_tabs[i].addEventListener("click", () => {
@@ -13,63 +13,15 @@ for (let i = 0; i < main_tabs.length; i++) {
     });
 }
 
-let bar_positions = [
-    "translate-x-[0%]",
-    "translate-x-full",
-    "translate-x-[200%]",
-    "translate-x-[300%]"
-];
 main_tabs[0].addEventListener("click", () => {
-    bar_positions.forEach(e => {
-        if(bar.classList.contains(e)){
-            bar.classList.remove(e);
-        }
-    });
-    bar.classList.add("translate-x-[0%]");
+    bar.style.transform = "translateX(0%)";
 });
 main_tabs[1].addEventListener("click", () => {
-    bar_positions.forEach(e => {
-        if(bar.classList.contains(e)){
-            bar.classList.remove(e);
-        }
-    });
-    bar.classList.add("translate-x-full");
+    bar.style.transform = "translateX(100%)";
 });
 main_tabs[2].addEventListener("click", () => {
-    bar_positions.forEach(e => {
-        if(bar.classList.contains(e)){
-            bar.classList.remove(e);
-        }
-    });
-    bar.classList.add("translate-x-[200%]");
+    bar.style.transform = "translateX(200%)";
 });
 main_tabs[3].addEventListener("click", () => {
-    bar_positions.forEach(e => {
-        if(bar.classList.contains(e)){
-            bar.classList.remove(e);
-        }
-    });
-    bar.classList.add("translate-x-[300%]");
-});
-*/
-const main_tabs = document.querySelectorAll(".main-tab");
-const bar = document.querySelector(".tab-bar");
-
-const bar_positions = [
-    "translate-x-[0%]",
-    "translate-x-full",
-    "translate-x-[200%]",
-    "translate-x-[300%]"
-];
-
-main_tabs.forEach((tab, i) => {
-    tab.addEventListener("click", () => {
-        main_tabs.forEach((t, j) => {
-            t.classList.toggle("text-white", i === j);
-            t.classList.toggle("text-gray-400", i !== j);
-        });
-
-        bar.classList.remove(...bar_positions);
-        bar.classList.add(bar_positions[i]);
-    });
+    bar.style.transform = "translateX(300%)";
 });
