@@ -11,7 +11,9 @@
     <link rel="stylesheet" href="./src/output.css" />
 </head>
 <body class="h-[93vh] mx-0 sm:mx-5 mt-2 flex justify-center bg-black">
-    <nav class="pr-2 flex-col justify-between overflow-scroll flex">
+    <nav
+        class="pr-2 flex-col justify-between overflow-scroll scrollbar-none flex"
+    >
         <ul
             class="list-none text-white cursor-pointer flex flex-col gap-3 pl-2"
         >
@@ -26,24 +28,24 @@
                     <path
                         fill-rule="evenodd"
                         d="
-        M 18 12
-        H 92
-        L 84 24
-        L 42 68
-        H 84
-        L 76 82
-        H 8
-        L 16 68
-        L 58 26
-        H 10
-        Z
+    M 18 12
+    H 92
+    L 84 24
+    L 42 68
+    H 84
+    L 76 82
+    H 8
+    L 16 68
+    L 58 26
+    H 10
+    Z
 
-        M 62 26
-        L 70 26
-        L 34 68
-        H 26
-        Z
-    "
+    M 62 26
+    L 70 26
+    L 34 68
+    H 26
+    Z
+"
                     />
                 </svg>
             </li>
@@ -110,24 +112,24 @@
                     <path
                         fill-rule="evenodd"
                         d="
-        M 18 12
-        H 92
-        L 84 24
-        L 42 68
-        H 84
-        L 76 82
-        H 8
-        L 16 68
-        L 58 26
-        H 10
-        Z
+    M 18 12
+    H 92
+    L 84 24
+    L 42 68
+    H 84
+    L 76 82
+    H 8
+    L 16 68
+    L 58 26
+    H 10
+    Z
 
-        M 62 26
-        L 70 26
-        L 34 68
-        H 26
-        Z
-    "
+    M 62 26
+    L 70 26
+    L 34 68
+    H 26
+    Z
+"
                     />
                 </svg>
 
@@ -182,23 +184,33 @@
     </nav>
 
     <main
-        class="border-x-[0.5px] w-full sm:w-full md:w-[45%] border-gray-400 flex flex-col gap-2 overflow-scroll"
+        class="border-x-[0.5px] w-full sm:w-full md:w-[45%] border-gray-400 flex flex-col gap-2 overflow-scroll scrollbar-none"
     >
-        <div class="flex items-start gap-2 sticky top-[-5px] bg-black z-50">
-            <span
-                class="material-symbols-outlined text-white cursor-pointer"
-            >
-                arrow_back
-            </span>
-            <div class="flex flex-col">
-                <span class="text-white text-xl flex items-center gap-2"
-                    >UserName<img
-                        src="./assets/verified.webp"
-                        alt="verified"
-                        class="w-5"
-                /></span>
-                <span class="text-gray-400 text-sm">50.5K Posts</span>
+        <div
+            class="flex items-start justify-between sticky top-[-5px] bg-black z-50"
+        >
+            <div class="flex items-start gap-2">
+                <span
+                    class="material-symbols-outlined text-white cursor-pointer"
+                >
+                    arrow_back
+                </span>
+                <div class="flex flex-col">
+                    <span class="text-white text-xl flex items-center gap-2"
+                        >UserName<img
+                            src="./assets/verified.webp"
+                            alt="verified"
+                            class="w-5"
+                    /></span>
+                    <span class="text-gray-400 text-sm">50.5K Posts</span>
+                </div>
             </div>
+            <span
+                class="material-symbols-outlined text-white mr-2 cursor-pointer md:hidden block relative z-50"
+                id="menu"
+            >
+                menu
+            </span>
         </div>
         <img src="./assets/cover.png" alt="" />
         <div
@@ -510,10 +522,10 @@
     </main>
 
     <div
-        class="right_sidebar md:flex flex-col pl-3 gap-4 h-full overflow-scroll hidden"
+        class="right_sidebar md:flex flex-col pl-3 gap-4 h-full overflow-scroll absolute md:static scrollbar-none z-50 transition-all duration-300 ease-linear right-0 bg-black md:bg-none -right-full"
     >
-        <div class="search_bar flex w-full">
-            <span
+        <div class="search_bar flex w-full items-center">
+            <div class="flex"><span
                 class="material-symbols-outlined rounded-tl-full rounded-bl-full bg-gray-800 text-gray-400 flex items-center px-2"
             >
                 search
@@ -522,7 +534,11 @@
                 type="text"
                 placeholder="Search"
                 class="rounded-tr-full rounded-br-full bg-gray-800 py-2 text-white w-full"
-            />
+            /></div>
+            
+            <span class="material-symbols-outlined text-white menu_close cursor-pointer md:hidden">
+            close
+            </span>
         </div>
 
         <div class="follow flex flex-col gap-2 p-2 bg-gray-950 rounded-2xl">
@@ -607,7 +623,7 @@
             >
         </div>
         <div
-            class="whatsHappening flex flex-col bg-gray-950 rounded-2xl p-2 gap-2 overflow-scroll h-full"
+            class="whatsHappening flex flex-col bg-gray-950 rounded-2xl p-2 gap-2 overflow-scroll scrollbar-none h-full"
         >
             <h2
                 class="text-white text-xl sticky top-[-10px] bg-gray-950 pb-2"
