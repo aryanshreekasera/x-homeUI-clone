@@ -31,12 +31,6 @@ main_tabs[3].addEventListener("click", () => {
 });
 
 menu.addEventListener("click" , () => {
-    // sidebar.classList.toggle("absolute")
-    // sidebar.classList.toggle("hidden")
-    // setTimeout(() => {
-    // sidebar.style.transform = "translateX(-95%)"
-    // },0)
-    // // sidebar.classList.remove("right-[-40%]")
     sidebar.classList.remove("-right-full")
 })
 
