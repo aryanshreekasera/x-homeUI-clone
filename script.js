@@ -1,8 +1,8 @@
 const main_tabs = document.querySelectorAll(".main-tab");
 const bar = document.querySelector(".tab-bar");
-const menu = document.getElementById("menu")
-const sidebar = document.querySelector(".right_sidebar")
-const close = document.querySelector(".menu_close")
+const menu = document.getElementById("menu");
+const sidebar = document.querySelector(".right_sidebar");
+const close = document.querySelector(".menu_close");
 
 for (let i = 0; i < main_tabs.length; i++) {
     main_tabs[i].addEventListener("click", () => {
@@ -30,10 +30,16 @@ main_tabs[3].addEventListener("click", () => {
     bar.style.transform = "translateX(300%)";
 });
 
-menu.addEventListener("click" , () => {
-    sidebar.classList.remove("-right-full")
-})
+menu.addEventListener("click", () => {
+    sidebar.classList.remove("hidden");
+    setTimeout(() => {
+        sidebar.classList.remove("-right-full");
+    }, 0);
+});
 
-close.addEventListener("click" , () => {
-    sidebar.classList.add("-right-full")
-})
+close.addEventListener("click", () => {
+    sidebar.classList.add("-right-full");
+    setTimeout(() => {
+        sidebar.classList.add("hidden");
+    }, 300);
+});
