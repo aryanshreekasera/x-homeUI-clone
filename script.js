@@ -3,6 +3,8 @@ const bar = document.querySelector(".tab-bar");
 const menu = document.getElementById("menu");
 const sidebar = document.querySelector(".right_sidebar");
 const close = document.querySelector(".menu_close");
+const like_buttons = document.querySelectorAll(".like");
+const bookmark_buttons = document.querySelectorAll(".bookmark");
 
 for (let i = 0; i < main_tabs.length; i++) {
     main_tabs[i].addEventListener("click", () => {
@@ -33,13 +35,45 @@ main_tabs[3].addEventListener("click", () => {
 menu.addEventListener("click", () => {
     sidebar.classList.remove("hidden");
     setTimeout(() => {
-        sidebar.classList.remove("-right-full");
+        sidebar.classList.remove("right-[-100%]");
     }, 0);
 });
 
 close.addEventListener("click", () => {
-    sidebar.classList.add("-right-full");
+    sidebar.classList.add("right-[-100%]");
     setTimeout(() => {
         sidebar.classList.add("hidden");
     }, 300);
+});
+
+like_buttons.forEach((e, i) => {
+    e.addEventListener("click", () => {
+        document
+            .querySelector(`.post${i + 1} .like .outlined`)
+            .classList.toggle("hidden");
+        document
+            .querySelector(`.post${i + 1} .like .filled`)
+            .classList.toggle("hidden");
+        if (e.style.fill === "rgb(255, 100, 103)") {
+            e.style.fill = "";
+        } else {
+            e.style.fill = "#ff6467ff";
+        }
+    });
+});
+
+bookmark_buttons.forEach((e, i) => {
+    e.addEventListener("click", () => {
+        document
+            .querySelector(`.post${i + 1} .bookmark .outlined`)
+            .classList.toggle("hidden");
+        document
+            .querySelector(`.post${i + 1} .bookmark .filled`)
+            .classList.toggle("hidden");
+        if (e.style.fill === "rgb(255, 255, 255)") {
+            e.style.fill = "";
+        } else {
+            e.style.fill = "#ffffff";
+        }
+    });
 });
